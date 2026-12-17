@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name · Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name. Ask my AI anything about my work before we talk." />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Your Name</h1>
+    <p class="tagline">Flutter developer building clean, useful mobile apps.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#interview">Interview my portfolio</a>
+      <a class="btn" href="mailto:you@example.com">Email me</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="interview" class="chat-section">
+      <h2>Interview my portfolio</h2>
+      <p class="muted">Ask anything you'd ask in a first interview. The answers come only from what I've written about my work.</p>
+
+      <div class="chat" aria-live="polite">
+        <div id="log" class="log">
+          <div class="msg bot">Hi! I'm the AI version of this portfolio. Ask me about my projects, skills or how I work.</div>
+        </div>
+        <div id="chips" class="chips">
+          <button type="button">What's your strongest project?</button>
+          <button type="button">Why should we hire you?</button>
+          <button type="button">What's your tech stack?</button>
+          <button type="button">Tell me about a hard bug you fixed.</button>
+        </div>
+        <form id="form" class="composer">
+          <label for="input" class="sr-only">Your question</label>
+          <input id="input" autocomplete="off" maxlength="1500" placeholder="Ask a question…" required />
+          <button id="send" class="btn primary" type="submit">Ask</button>
+        </form>
+      </div>
+      <p class="fine">AI answers can be wrong. For anything important, email me.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Track Expenditure</h3>
+          <p>A Flutter app for tracking daily spending, with a custom drawer and background audio.</p>
+          <p class="tags">Flutter · Dart</p>
+        </article>
+        <article class="card">
+          <h3>Portfolio Chat</h3>
+          <p>This site: an AI that answers recruiters' questions about my work, on Cloudflare Workers and Claude.</p>
+          <p class="tags">TypeScript · Cloudflare Workers · Claude API</p>
+        </article>
+        <article class="card">
+          <h3>[Project 3]</h3>
+          <p>[One sentence on what it does and the result.]</p>
+          <p class="tags">[Stack]</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="tags big">Flutter · Dart · TypeScript · Git · [add yours]</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="mailto:you@example.com">you@example.com</a> · <a href="https://github.com/">GitHub</a>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+name = "portfolio-chat"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Static portfolio site (HTML/CSS/JS) served from ./public
+[assets]
+directory = "./public"
+
+# Lets the Worker import knowledge.md as a plain string
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+fallthrough = true
+
+# Per-visitor rate limit: 10 questions per minute
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
+
+[vars]
+# Model that answers questions. Change to "claude-haiku-5-5" for a much cheaper bot.
+MODEL = "claude-opus-5-5"
+OWNER_NAME = "Your Name"
+CONTACT_EMAIL = "you@example.com"
